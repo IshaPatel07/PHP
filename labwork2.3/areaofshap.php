@@ -20,7 +20,7 @@
     <br><br>
 
     <input type="submit" name="submit" value="Calculate Area">
-
+`
 </form>
 
 <?php
